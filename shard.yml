@@ -1,0 +1,10 @@
+name: ara3314
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Prime Numbers Study Coach — plans a friendly study routine for prime numbers: sessions, exercises, review and streak goal (ARA 3314, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3314:
+    main: src/main.cr
